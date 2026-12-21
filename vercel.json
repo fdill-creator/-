@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "api/v2/gen.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/v2/gen",
+      "dest": "/api/v2/gen.py"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/api/v2/gen.py"
+    }
+  ]
+}
